@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Wiser\Logging\Logging.csproj" />
+    <ProjectReference Include="..\..\Wiser\MqttInterface\MqttInterface.csproj" />
+    <ProjectReference Include="..\..\Wiser\Routing\Routing.csproj" />
+    <ProjectReference Include="..\SoftPlc\SoftPlc.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Config.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

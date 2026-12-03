@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<config>
+
+  <!-- Configure the SpeakerBinding-->
+  <plcBinding name="Interlocking">
+    <plcXmlFile>D:\Software Devlopment\PanelSim\Test project.xml</plcXmlFile>
+		<pouName>main</pouName>
+  </plcBinding>
+  
+</config>
